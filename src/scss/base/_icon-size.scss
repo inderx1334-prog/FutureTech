@@ -25,4 +25,34 @@
         height: 34px;
         width: 34px;
     }
+
+    &_sun {
+        height: 30px;
+        width: 30px;
+
+        @media (min-width: $laptop) {
+            height: 40px;
+            width: 40px; 
+        }
+
+        @media (min-width: $desktop) {
+            height: 50px;
+            width: 50px; 
+        }
+    }
+
+    &_arrow-circle {
+        height: 40px;
+        width: 40px;
+
+        @media (min-width: $laptop) {
+            height: 44px;
+            width: 44px; 
+        }
+
+        @media (min-width: $desktop) {
+            height: 52px;
+            width: 52px; 
+        }
+    }
 }
