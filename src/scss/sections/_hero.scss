@@ -2,14 +2,26 @@
 @use '../abstracts/mixins' as *;
 
 .hero {
-    padding-top: 40px;
     overflow: hidden;
 
     &__space {
         @media (min-width: $laptop) {
             display: flex;
-            align-items: center;
-            height: 568px;
+        }
+    }
+
+    &__text-sect {
+        padding-top: 40px;
+        padding-bottom: 30px;
+        
+        @media (min-width: $laptop) {
+            padding-top: 100px;
+            padding-bottom: 100px;
+        }
+
+        @media (min-width: $desktop) {
+            padding-top: 150px;
+            padding-bottom: 100px;
         }
     }
 
@@ -35,20 +47,19 @@
         @include main-title();
 
         @media (min-width: $laptop) {
-            width: 717px;
+            max-width: 681px;
             font-size: 55px;
             margin-bottom: 14px;
         }
 
         @media (min-width: $desktop) {
-            width: 893px;
+            max-width: 867px;
             font-size: 70px;
             margin-bottom: 20px;
         }
     }
 
     &__text {
-        margin-bottom: 30px;
         @include text ();
 
         span {
@@ -61,36 +72,43 @@
 
         @media (min-width: $laptop) {
             font-size: 16px;
-            width: 717px;
-            margin-bottom: 100px;
+            max-width: 717px;
         }
         
         @media (min-width: $desktop) {
             font-size: 18px;
-            width: 893px;
+            max-width: 893px;
         }
     }
 
     &__stats-list {
         display: flex;
         border-top: $borderdark15;
-
-        @media (min-width: $laptop) {
-            width: 837px;
-        }
     }
 
     &__stat-item {
         text-align: left;
         padding: 20px 0;
         background-color: $dark-08;
-        position: relative;
-        z-index: 2;
 
         @media (min-width: $laptop) {
             padding: 30px 0;
         }
 
+        @media (min-width: $desktop) {
+            padding: 50px 0;
+        }
+
+        &:nth-child(1) {
+            @media (min-width: $laptop) {
+                padding-right: 40px;
+            }
+
+            @media (min-width: $desktop) {
+                padding-right: 50px;
+            }
+        }
+        
         &:nth-child(2) {
             padding-left: 20px;
             padding-right: 20px;
@@ -102,11 +120,22 @@
                 padding-right: 40px;
             }
 
+            @media (min-width: $desktop) {
+                padding-left: 50px;
+                padding-right: 50px;
+            }
         }
 
         &:nth-child(3) {
             padding-left: 20px;
 
+            @media (min-width: $laptop) {
+                padding-left: 40px;
+            }
+
+            @media (min-width: $desktop) {
+                padding-left: 50px;
+            }
         }
     }
 
@@ -143,13 +172,31 @@
     &__explore {
         position: relative;
         border-left: $borderdark15;
+        padding-top: 100px;
+        padding-bottom: 40px;
+        padding-left: 24px;
+        padding-right: 24px;
+
+        @media (min-width: $laptop) {
+            padding-left: 50px;
+            padding-right: 0;
+            padding-top: 303px;
+            padding-bottom: 50px;
+        }
+
+        @media (min-width: $desktop) {
+            padding-left: 80px;
+            padding-right: 0;
+            padding-top: 395px;
+            padding-bottom: 80px;
+        }
 
         .image {
             width: 390px;
             height: 358px;
             position: absolute;
             z-index: -1;
-            top: -260px;
+            top: -165px;
             left: -40px;
 
             @media (min-width: $laptop) {
@@ -157,21 +204,16 @@
                 height: 422px;
                 top: -107px;
                 left: -25px;
-                transform: rotate(30deg);
+                transform: rotate(31deg);
             }
-        }
-    }
-    
-    &__content {
-        padding-left: 24px;
-        padding-right: 24px;
-        margin-top: 100px;
-        margin-bottom: 40px;
 
-        @media (min-width: $laptop) {
-            padding-left: 40px;
-            margin-top: 303px;
-            margin-bottom: 50px;
+            @media (min-width: $desktop) {
+                width: 894px;
+                height: 606px;
+                top: -172px;
+                left: -30px;
+                transform: rotate(31deg);
+            }
         }
     }
 
@@ -237,25 +279,37 @@
     }
 
     &__list {
+    
         @media (min-width: $laptop) {
             display: flex;
-            align-items: center;
             border-top: $borderdark15;
             border-bottom: $borderdark15;
         }
     }
 
     &__item {
-        padding-top: 30px;
-        padding-bottom: 30px;
+        padding: 30px 0;
 
         @media (min-width: $laptop) {
-            padding-top: 40px;
-            padding-bottom: 40px;
-            padding-right: 50px;
+            padding: 40px 0px;
             width: 410px;
         }
 
+        @media (min-width: $desktop) {
+            padding: 50px 0;
+            width: 505px; 
+        }
+
+        &:nth-child(1) {
+            @media (min-width: $laptop) {
+                padding-right: 50px;
+            }
+
+            @media (min-width: $desktop) {
+                padding-right: 80px;
+            }
+        }
+        
         &:nth-child(2) {
             border-top: $borderdark15;
             border-bottom: $borderdark15;
@@ -265,15 +319,26 @@
                 border-bottom: none;
                 border-left: $borderdark15;
                 border-right: $borderdark15;
+                width: 460px;
                 padding-left: 50px;
-                width: 460px;  
+                padding-right: 50px;
             }
-        }
 
+            @media (min-width: $desktop) {
+                width: 585px;
+                padding-left: 80px;
+                padding-right: 80px;
+            }
+        
+        }
+        
         &:nth-child(3) {
             @media (min-width: $laptop) {
                 padding-left: 50px;
-                padding-right: 0;   
+            }
+
+            @media (min-width: $desktop) {
+                padding-left: 80px;
             }
         }
     }
@@ -322,6 +387,14 @@
 
         @media (min-width: $desktop) {
             font-size: 20px;
+        }
+    }
+
+    &__icon-trans {
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+
+        &:hover {
+            transform: translateY(-10px);
         }
     }
 }
