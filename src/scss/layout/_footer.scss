@@ -1,3 +1,184 @@
+@use '../base/button' as *;
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
 .footer {
     
+    &__main {
+        padding: 40px 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        border-bottom: $borderdark15;
+
+        @media (min-width: $laptop) {
+            gap: 0;
+            padding: 60px 0;
+            justify-content: space-between;
+        }
+
+        @media (min-width: $desktop) {
+            padding: 80px 0;
+        }
+    }
+
+    &__menu {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 169px;
+
+        @media (min-width: $laptop) {
+            gap: 12px;
+        }
+
+        @media (min-width: $desktop) {
+            gap: 18px;
+        }
+    }
+
+    &__title {
+        @include mini-titles($font-size: 16px, $line-height: 130%);
+        margin-bottom: 8px;
+
+        @media (min-width: $laptop) {
+            font-size: 18px;
+            margin-bottom: 16px;
+        }
+
+        @media (min-width: $desktop) {
+            font-size: 20px;
+            margin-bottom: 18px;
+        }
+    }
+
+    &__link {
+        @include text($line-height: 130%);
+
+        @media (min-width: $desktop) {
+            font-size: 18px;
+        }
+    }
+
+    &__new {
+        font-size: 12px;
+        display: inline-flex;
+        color: white;
+        border: 1px solid #3a3220;
+        border-radius: 4px;
+        padding: 2px 10px;
+        width: 46px;
+        height: 22px;
+        align-items: center;
+        justify-content: center;
+        box-shadow:
+        inset 0 0 0 1px rgba(255, 215, 120, .06),
+        0 0 10px rgba(255, 200, 80, .08);
+    }
+
+    &__btn-menu {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    &__buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+
+        @media (min-width: $laptop) {
+            flex-direction: column;
+            gap: 18px;
+        }
+    }
+
+    &__res-btn {
+        height: 37px;
+
+        @media (min-width: $desktop) {
+            height: 47px;
+        }
+        
+        &:nth-child(1) {
+            width: 130px;
+
+            @media (min-width: $desktop) {
+                width: 165px;
+            }
+        }
+
+        &:nth-child(2) {
+            width: 97px;
+
+            @media (min-width: $desktop) {
+                width: 122px;
+            }
+        }
+
+        &:nth-child(3) {
+            width: 100px;
+
+            @media (min-width: $desktop) {
+                width: 126px;
+            }
+        }
+
+        &:nth-child(4) {
+            width: 156px;
+
+            @media (min-width: $desktop) {
+                width: 198px;
+            }
+        }
+    }
+
+    &__bottom {
+        padding: 24px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        @media (min-width: $laptop) {
+            flex-direction: row;
+            justify-content: space-between;
+            .footer__link-icons{ order: 2 };
+            .footer__link{ order: 3 };
+        }
+    }
+
+    &__link-icons {
+        display: flex;
+        gap: 14px;
+    }
+
+    &__icon-trans {
+        width: 20px;
+        height: 20px;
+
+        @media (min-width: $desktop) {
+            width: 24px;
+            height: 24px;
+        }
+    }
+
+    &__link-low {
+        display: inline-block;
+        @include text ($line-height: 120%);
+
+        @media (min-width: $desktop) {
+            font-size: 18px;
+        }
+        
+
+        &:nth-child(1) {
+            border-right: $borderdark15;
+            padding-right: 8px;
+        }
+
+        &:nth-child(2) {
+            padding-left: 8px;
+        }
+    }
 }
