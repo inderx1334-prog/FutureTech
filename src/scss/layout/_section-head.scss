@@ -1,0 +1,47 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.section-head {
+    padding: 40px 0;
+    background: $dark-10;
+    border-top: $borderdark15;
+    border-bottom: $borderdark15;
+
+    @media (min-width: $laptop) {
+        padding: 80px 0;
+    }
+
+    @media (min-width: $desktop) {
+        padding: 120px 0;
+    }
+}
+
+.power-text {
+    background: $dark-20;
+    border-radius: 4px;
+    padding: 4px 8px;
+    margin-bottom: 10px;
+    @include text ($color: $white);
+
+    @media (min-width: $laptop) {
+        font-size: 16px;
+    }
+
+    @media (min-width: $desktop) {
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+
+}
+
+.title {
+    @include mini-titles ($font-size: 28px, $line-height: 130%);
+
+    @media (min-width: $laptop) {
+        font-size: 44px;
+    }
+
+    @media (min-width: $laptop) {
+        font-size: 58px;
+    }
+}
