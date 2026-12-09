@@ -40,3 +40,19 @@
         letter-spacing: $letter-spacing;
         color: $color;
 }
+
+@mixin link-button ($border-radius: 8px, $font-size: 14px, $font-weight: 400,
+        $line-height: 150%, $letter-spacing: -0.03em, $height: 49px, $border: $borderdark15,
+        $background-color: $dark-08, $font-family: $inter, $color: $grey-60){
+        font-size: $font-size;
+        border-radius: $border-radius;
+        font-weight: $font-weight;
+        line-height: $line-height;
+        letter-spacing: $letter-spacing;
+        height: $height;
+        border: $border;
+        background-color: $background-color;
+        font-family: $font-family;
+        color: $color;
+        @include flex ($justify: center, $align: center, $gap: 4px);
+}

@@ -16,6 +16,14 @@
     }
 }
 
+.head-content {
+    @media (min-width: $laptop) {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
 .power-text {
     background: $dark-20;
     border-radius: 4px;
@@ -41,7 +49,32 @@
         font-size: 44px;
     }
 
-    @media (min-width: $laptop) {
+    @media (min-width: $desktop) {
         font-size: 58px;
+    }
+}
+
+.link {
+    width: 358px;
+    height: 49px;
+    @include link-button ();
+
+    @media (min-width: $laptop) {
+        width: 152px;
+        height: 49px;
+    }
+
+    @media (min-width: $desktop) {
+        width: 195px;
+        height: 63px;
+        font-size: 18px;
+    }
+
+    &_insights {
+        margin-top: 30px;
+
+        @media (min-width: $laptop) {
+           margin-top: 0px; 
+        }
     }
 }
