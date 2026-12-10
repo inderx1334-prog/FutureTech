@@ -61,31 +61,51 @@
             max-width: 897px;
         }
     }
+
+    &_real-readers {
+        max-width: 351px;
+
+        @media (min-width: $laptop) {
+            max-width: 885px;
+        }
+    }
 }
 
 .link {
-    width: 358px;
+    max-width: 358px;
     height: 49px;
+    padding: 14px 20px;
     @include link-button ();
 
     @media (min-width: $laptop) {
-        width: 152px;
+        max-width: 152px;
         height: 49px;
     }
 
     @media (min-width: $desktop) {
-        width: 195px;
+        max-width: 195px;
         height: 63px;
         font-size: 18px;
+        padding: 18px 24px;
     }
 
     &_knowledge {
         @media (min-width: $laptop) {
-           width: 183px; 
+           max-width: 183px; 
         }
 
         @media (min-width: $desktop) {
-           width: 235px; 
+           max-width: 235px; 
+        }
+    }
+
+    &_real-readers {
+        @media (min-width: $laptop) {
+            max-width: 198px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 250px;
         }
     }
 }

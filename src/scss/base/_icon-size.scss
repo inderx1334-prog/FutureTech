@@ -75,9 +75,19 @@
             width: 60px;
         }
 
-        @media (min-width: $laptop) {
+        @media (min-width: $desktop) {
             height: 80px;
             width: 80px;
+        }
+    }
+
+    &_yellow-star {
+        height: 20px;
+        width: 20px;
+
+        @media (min-width: $desktop) {
+            height: 24px;
+            width: 24px;
         }
     }
 }
