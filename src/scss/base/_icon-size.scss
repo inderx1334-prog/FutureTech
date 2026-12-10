@@ -65,4 +65,19 @@
             width: 24px;
         }
     }
+
+    &_knowledge {
+        height: 50px;
+        width: 50px;
+
+        @media (min-width: $laptop) {
+            height: 60px;
+            width: 60px;
+        }
+
+        @media (min-width: $laptop) {
+            height: 80px;
+            width: 80px;
+        }
+    }
 }

@@ -26,6 +26,7 @@
 
 .power-text {
     background: $dark-20;
+    display: inline-block;
     border-radius: 4px;
     padding: 4px 8px;
     margin-bottom: 10px;
@@ -43,14 +44,22 @@
 }
 
 .title {
+    margin-bottom: 30px;
     @include mini-titles ($font-size: 28px, $line-height: 130%);
 
     @media (min-width: $laptop) {
         font-size: 44px;
+        margin-bottom: 0px;
     }
 
     @media (min-width: $desktop) {
         font-size: 58px;
+    }
+
+    &_knowledge {
+        @media (min-width: $laptop) {
+            max-width: 897px;
+        }
     }
 }
 
@@ -70,11 +79,13 @@
         font-size: 18px;
     }
 
-    &_insights {
-        margin-top: 30px;
-
+    &_knowledge {
         @media (min-width: $laptop) {
-           margin-top: 0px; 
+           width: 183px; 
+        }
+
+        @media (min-width: $desktop) {
+           width: 235px; 
         }
     }
 }
