@@ -1,0 +1,139 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.cta {
+    padding: 40px 0;
+    background-color: $dark-10;
+    border-top: $borderdark15;
+    border-bottom: $borderdark15;
+
+    @media (min-width: $laptop) {
+        padding: 80px 0;
+    }
+
+    @media (min-width: $desktop) {
+        padding: 120px 0;
+    }
+    
+    &__logotype {
+        @include flex ($gap: 20px);
+    }
+
+    &__heading {
+        display: none;
+        border-radius: 4px;
+        padding: 4px 8px;
+        background: $dark-20;
+        @include text ($font-weight: 500, $color: $white);
+
+        @media (min-width: $laptop) {
+            display: inline;
+            font-size: 16px;
+        }
+
+        @media (min-width: $desktop) {
+            font-size: 20px;
+        }
+
+        &_log {
+            display: inline;
+
+            @media (min-width: $laptop) {
+                display: none;
+            }
+        }
+    }
+
+    &__top-content {
+        @media (min-width: $laptop) {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+    }
+
+    &__title {
+        margin-top: 20px;
+        margin-bottom: 4px;
+        @include main-title ($font-size: 28px, $line-height: 130%);
+
+        @media (min-width: $laptop) {
+            margin-top: 10px;
+            margin-bottom: 20px;
+            font-size: 44px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-top: 16px;
+            margin-bottom: 30px;
+            font-size: 58px;
+        }
+    }
+
+    &__text {
+        @include text ();
+
+        @media (min-width: $laptop) {
+            font-size: 16px;
+        }
+
+        @media (min-width: $desktop) {
+            font-size: 18px;
+        }
+    }
+
+    &__list {
+        border: $borderdark15;
+        padding: 10px;
+        background-color: $dark-08;
+        border-radius: 10px;
+        margin-top: 40px;
+        @include flex ($flex-direction: column ,$gap: 10px);
+
+        @media (min-width: $laptop) {
+            flex-direction: row;
+        }
+
+        @media (min-width: $desktop) {
+            padding: 20px;
+            border-radius: 12px;
+            gap: 20px;
+        }
+    }
+
+    &__item {
+        background: $dark-10;
+        border-radius: 10px;
+        padding: 24px;
+
+        @media (min-width: $laptop) {
+            padding: 30px;
+            width: 413px;
+            height: 168px;
+        }
+
+        @media (min-width: $laptop) {
+            padding: 40px;
+            border-radius: 12px;
+            width: 505px;
+            height: 206px;
+        }
+    }
+
+    &__top {
+        margin-bottom: 10px;
+        @include flex ($justify: space-between);
+    }
+
+    &__mini-title {
+        @include mini-titles ($font-weight: 600, $font-size: 16px)
+    }
+
+    &__icon-trans {
+        transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+
+        &:hover {
+            transform: translateY(-10px);
+        }
+    }
+}
