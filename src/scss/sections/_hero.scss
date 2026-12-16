@@ -171,13 +171,13 @@
 
     &__explore {
         position: relative;
-        border-left: $borderdark15;
         padding-top: 100px;
         padding-bottom: 40px;
         padding-left: 24px;
         padding-right: 24px;
 
         @media (min-width: $laptop) {
+            border-left: $borderdark15;
             padding-left: 50px;
             padding-right: 0;
             padding-top: 303px;

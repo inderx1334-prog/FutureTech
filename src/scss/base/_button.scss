@@ -63,3 +63,18 @@
         width: 34px;
     }
 }
+
+.mini-button {   
+        width: 79px;
+        height: 33px;
+        border-radius: 100px;
+        border: $borderdark15;
+        background: $dark-10;
+        @include flex ($justify: center, $gap:4px);
+        @include text ();
+
+        @media (min-width: $desktop) {
+            font-size: 18px;
+        }
+}
+

@@ -1,0 +1,67 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.main-head {
+    padding: 40px 0;
+
+    @media (min-width: $laptop) {
+        padding-top: 80px;
+        padding-bottom: 100px;
+    }
+
+    @media (min-width: $desktop) {
+        padding-top: 130px;
+        padding-bottom: 150px;
+    }
+}
+
+.main-title {
+    margin-bottom: 14px;
+    max-width: 353px;
+    @include main-title($font-size: 28px);
+
+    @media (min-width: $laptop) {
+        max-width: 491px;
+        font-size: 55px;
+        margin-bottom: 20px;
+
+        span {
+            display: none;
+        }
+    }
+
+    @media (min-width: $desktop) {
+        max-width: 714px;
+        font-size: 80px;
+    }
+
+    &_word {
+        display: none;
+        margin-bottom: 0;
+
+        @media (min-width: $laptop) {
+            display: inline-block;
+        }
+    }
+}
+
+.cntnt {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.text {
+    display: inline-block;
+    @include text();
+
+    @media (min-width: $laptop) {
+        font-size: 16px;
+        max-width: 968px;
+    }
+
+    @media (min-width: $desktop) {
+        font-size: 18px;
+        max-width: 1078px;
+    }
+}

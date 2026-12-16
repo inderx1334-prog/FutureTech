@@ -1,0 +1,59 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.link {
+    border-radius: 8px; 
+    font-size: 14px;
+    width: 153px;
+    height: 49px;
+    font-weight: 400;
+    line-height: 150%; 
+    letter-spacing: -0.03em; 
+    border: $borderdark15;
+    background-color: $dark-08; 
+    font-family: $inter; 
+    color: $grey-60;
+    @include flex ($justify: center, $align: center, $gap: 4px);
+
+    @media (min-width: $laptop) {
+        width: 201px;
+    }
+
+    @media (min-width: $desktop) {
+        width: 277px;
+        font-size: 18px;
+        height: 63px;
+    }
+
+    &_knowledge {
+        @media (min-width: $laptop) {
+           max-width: 183px; 
+        }
+
+        @media (min-width: $desktop) {
+           max-width: 235px; 
+        }
+    }
+
+    &_real-readers {
+        @media (min-width: $laptop) {
+            max-width: 198px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 250px;
+        }
+    }
+
+    &_noarrow {
+        width: 140px;
+
+        @media (min-width: $laptop) {
+            width: 109px;
+        }
+
+        @media (min-width: $desktop) {
+            width: 136px;
+        }
+    }
+}
