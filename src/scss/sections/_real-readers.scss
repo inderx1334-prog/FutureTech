@@ -13,6 +13,7 @@
     &__list {
         @media (min-width: $laptop) {
             @include flex($justify: center);
+            align-items: stretch;
         }
 
         &_low {
@@ -27,6 +28,7 @@
     &__item {
         padding: 40px 0;
         @include flex ($flex-direction: column);
+        justify-content: flex-start;
 
         & + &::before {
             content: "";
@@ -109,6 +111,7 @@
         max-width: 358px;
         background: $dark-10;
         position: relative;
+        flex: 1;
 
         @media (min-width: $laptop) {
             padding: 40px 24px 24px;

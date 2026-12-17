@@ -65,6 +65,8 @@
 }
 
 .mini-button {   
+        width: 73px;
+        height: 33px;
         border-radius: 100px;
         border: $borderdark15;
         background: $dark-10;
@@ -77,6 +79,8 @@
         }
 
         @media (min-width: $desktop) {
+            width: 87px;
+            height: 43px;
             font-size: 18px;
         }
 
@@ -89,6 +93,26 @@
             @media (min-width: $desktop) {
                 font-size: 18px;
                 padding: 8px 16px;
+            }
+        }
+
+        &_heart {
+            @media (min-width: $laptop) {
+                width: 73px;
+            }
+            
+            @media (min-width: $desktop) {
+                width: 87px;
+            }
+        }
+
+        &_airplane {
+            @media (min-width: $laptop) {
+                width: 77px;
+            }
+            
+            @media (min-width: $desktop) {
+                width: 92px;
             }
         }
 }

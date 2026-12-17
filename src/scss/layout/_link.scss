@@ -30,6 +30,14 @@
         height: 63px;
     }
 
+    &_footer {
+        max-width: 156px;
+        
+        @media (min-width: $desktop) {
+            max-width: 198px;
+        }
+    }
+    
     &_resources-link {
         width: 310px;
 

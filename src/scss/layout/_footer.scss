@@ -129,14 +129,6 @@
                 width: 126px;
             }
         }
-
-        &:nth-child(4) {
-            width: 156px;
-
-            @media (min-width: $desktop) {
-                width: 198px;
-            }
-        }
     }
 
     &__bottom {
