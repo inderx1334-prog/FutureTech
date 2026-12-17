@@ -33,27 +33,46 @@
 
         @media (min-width: $laptop) {
             padding: 60px 0;
-            width: 640px;
+            width: 50%;
+            max-width: 640px;
 
             &:nth-child(1) {
                 order: 3;
-                padding-right: 40px;
+                padding-right: 50px;
                 border-right: $borderdark15;
+
+                @media (min-width: $desktop) {
+                    padding-right: 80px;
+                }
             }
             
             &:nth-child(2) {
-                padding-left: 40px;
+                padding-left: 50px;
                 order: 4;
+
+                @media (min-width: $desktop) {
+                    padding-left: 80px;
+                }
             }
 
             &:nth-child(3) {
                 order: 1;
+                padding-right: 50px;
                 border-right: $borderdark15;
+
+                @media (min-width: $desktop) {
+                    padding-right: 80px;
+                }
             }
 
             &:nth-child(4) {
-                padding-left: 40px;
+                padding-left: 50px;
                 order: 2;
+                display: block;
+
+                @media (min-width: $desktop) {
+                    padding-left: 80px;
+                }
             }
 
             &:nth-child(1)::after,
@@ -64,7 +83,7 @@
 
         @media (min-width: $desktop) {
             padding: 80px 0;
-            width: 798px;
+            max-width: 798px;
         }
     }
     
