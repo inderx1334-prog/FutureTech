@@ -13,7 +13,12 @@
     background-color: $dark-08; 
     font-family: $inter; 
     color: $grey-60;
+    transition: background-color 0.3s ease;
     @include flex ($justify: center, $align: center, $gap: 4px);
+
+    &:hover {
+        background-color: $dark-40;
+    }
 
     @media (min-width: $laptop) {
         width: 201px;
@@ -25,6 +30,34 @@
         height: 63px;
     }
 
+    &_view {
+        width: 358px;
+
+        @media (min-width: $laptop) {
+            width: 153px;
+        } 
+
+        @media (min-width: $desktop) {
+            width: 196px;
+        } 
+    }
+
+    &_viewall {
+        @media (min-width: $laptop) {
+            width: 114px;
+        } 
+
+        @media (min-width: $desktop) {
+            width: 146px;
+        } 
+    }
+
+    &_insightnamelow {
+        @media (min-width: $laptop) {
+            display: none;
+        }
+    }
+    
     &_knowledge {
         @media (min-width: $laptop) {
            max-width: 183px; 

@@ -3,6 +3,7 @@
 
 .main-head {
     padding: 40px 0;
+    border-bottom: $borderdark15;
 
     @media (min-width: $laptop) {
         padding-top: 80px;

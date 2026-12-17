@@ -47,9 +47,12 @@
         }
     }
     
+    &__hr {
+        @include line();
+    }
+
     &__content-item {
         padding: 40px 0;
-        border-top: $borderdark15;
 
         @media (min-width: $laptop) {
             padding: 60px 0;

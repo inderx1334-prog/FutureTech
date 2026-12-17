@@ -56,3 +56,12 @@
         color: $color;
         @include flex ($justify: center, $align: center, $gap: 4px);
 }
+
+@mixin line($color: $dark-15, $width: 1px) {
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: $width;
+        border: 0;
+        background: $color;
+}
