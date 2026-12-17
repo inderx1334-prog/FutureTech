@@ -46,7 +46,7 @@
     </header>
     <main class="main">
         <section class="hero">
-            <div class="container">
+            <div class="container container_visible">
                 <div class="hero__space">
                     <div class="hero__content-container">
                         <div class="hero__text-sect">
@@ -87,12 +87,12 @@
                             </div>
                             <h3 class="hero__resources-title">Explore 1000+ resources</h3>
                             <p class="hero__rexources-text">Over 1,000 articles on emerging tech trends and breakthroughs.</p>
-                            <button class="button hero__resources-btn">
+                            <a href="#" class="link link_resources-link">
                                 Explore Resources
                                 <svg class="icon icon_arrow">
                                     <use href="assets/icons.svg#arrow_up_right"></use>
                                 </svg>
-                            </button>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -280,7 +280,7 @@
                                     <h3 class="insights__name">John Techson</h3>
                                     <p class="insights__text">Quantum Computing</p>
                                 </div>
-                                <a href="#" class="insights__link">
+                                <a href="#" class="link link_insight">
                                     View Blog
                                     <svg class="icon icon_arrow">
                                         <use href="assets/icons.svg#arrow_up_right"></use>
@@ -295,19 +295,19 @@
                                     its applications, and its potential impact on various industries.
                                 </p>
                                 <div class="insights__likes">
-                                    <button class="insights__mini-button">
+                                    <button class="mini-button mini-button_insights">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         24.5k
                                     </button>
-                                    <button class="insights__mini-button">
+                                    <button class="mini-button mini-button_insights">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#messeges"></use>
                                         </svg>
                                         50
                                     </button>
-                                    <button class="insights__mini-button">
+                                    <button class="mini-button mini-button_insights">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#paper-airplane"></use>
                                         </svg>
@@ -315,7 +315,7 @@
                                     </button>
                                 </div>
                             </div>
-                            <a href="#" class="insights__link insights__link_post">
+                            <a href="#" class="link link_post">
                                 View Blog
                                 <svg class="icon icon_arrow">
                                     <use href="assets/icons.svg#arrow_up_right"></use>
@@ -329,7 +329,7 @@
                                     <h3 class="insights__name">Sarah Ethicist</h3>
                                     <p class="insights__text">AI Ethics</p>
                                 </div>
-                                <a href="#" class="insights__link">
+                                <a href="#" class="link link_insight">
                                     View Blog
                                     <svg class="icon icon_arrow">
                                         <use href="assets/icons.svg#arrow_up_right"></use>
@@ -344,19 +344,19 @@
                                     including bias, privacy, and transparency.
                                 </p>
                                 <div class="insights__likes">
-                                    <button class="insights__mini-button">
+                                    <button class="mini-button mini-button_insights">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#grey-heart"></use>
                                         </svg>
                                         32k
                                     </button>
-                                    <button class="insights__mini-button">
+                                    <button class="mini-button mini-button_insights">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#messeges"></use>
                                         </svg>
                                         72
                                     </button>
-                                    <button class="insights__mini-button">
+                                    <button class="mini-button mini-button_insights">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#paper-airplane"></use>
                                         </svg>
@@ -364,7 +364,7 @@
                                     </button>
                                 </div>
                             </div>
-                            <a href="#" class="insights__link insights__link_post">
+                            <a href="#" class="link link_post">
                                 View Blog
                                 <svg class="icon icon_arrow">
                                     <use href="assets/icons.svg#arrow_up_right"></use>
@@ -378,7 +378,7 @@
                                     <h3 class="insights__name">Astronomer X</h3>
                                     <p class="insights__text">Space Exploration</p>
                                 </div>
-                                <a href="#" class="insights__link">
+                                <a href="#" class="link link_insight">
                                     View Blog
                                     <svg class="icon icon_arrow">
                                         <use href="assets/icons.svg#arrow_up_right"></use>
@@ -393,19 +393,19 @@
                                     challenges of human colonization on Mars.
                                 </p>
                                 <div class="insights__likes">
-                                    <button class="insights__mini-button">
+                                    <button class="mini-button mini-button_insights">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#grey-heart"></use>
                                         </svg>
                                         20k
                                     </button>
-                                    <button class="insights__mini-button">
+                                    <button class="mini-button mini-button_insights">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#messeges"></use>
                                         </svg>
                                         31
                                     </button>
-                                    <button class="insights__mini-button">
+                                    <button class="mini-button mini-button_insights">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#paper-airplane"></use>
                                         </svg>
@@ -413,7 +413,7 @@
                                     </button>
                                 </div>
                             </div>
-                            <a href="#" class="insights__link insights__link_post">
+                            <a href="#" class="link link_post">
                                 View Blog
                                 <svg class="icon icon_arrow">
                                     <use href="assets/icons.svg#arrow_up_right"></use>
@@ -703,6 +703,7 @@
                         </div>
                     </li>
                 </ul>
+                <div class="real-readers__hr"></div>
                 <ul class="real-readers__list real-readers__list_low">
                     <li class="real-readers__item">
                         <div class="real-readers__subject">
@@ -914,30 +915,30 @@
                 <nav class="footer__btn-menu">
                     <h4 class="footer__title">Resources</h4>
                     <div class="footer__buttons">
-                        <button class="button footer__res-btn">
+                        <a href="#" class="link footer__res-btn">
                             Whitepapers
                             <svg class="icon icon_arrow">
                                 <use href="assets/icons.svg#arrow_up_right"></use>
                             </svg>
-                        </button>
-                        <button class="button footer__res-btn">
+                        </a>
+                        <a href="#" class="link footer__res-btn">
                             Ebooks
                             <svg class="icon icon_arrow">
                                 <use href="assets/icons.svg#arrow_up_right"></use>
                             </svg>
-                        </button>
-                        <button class="button footer__res-btn">
+                        </a>
+                        <a href="#" class="link footer__res-btn">
                             Reports
                             <svg class="icon icon_arrow">
                                 <use href="assets/icons.svg#arrow_up_right"></use>
                             </svg>
-                        </button>
-                        <button class="button footer__res-btn">
+                        </a>
+                        <a href="#" class="link footer__res-btn">
                             Research Papers
                             <svg class="icon icon_arrow">
                                 <use href="assets/icons.svg#arrow_up_right"></use>
                             </svg>
-                        </button>
+                        </a>
                     </div>
                 </nav>
             </div>

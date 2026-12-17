@@ -2,7 +2,7 @@
 @use '../abstracts/mixins' as *;
 
 .knowledge {
-
+    position: relative;
     &__content {
         @media (min-width: $laptop) {
             @include flex ();
@@ -71,7 +71,12 @@
     &__link {
         margin-top: 24px;
         margin-bottom: 20px;
+        transition: 0.3s ease;
         @include link-button($border-radius: 6px, $background-color: $dark-10);
+
+        &:hover {
+            background-color: $dark-15;
+        }
 
         @media (min-width: $laptop) {
             width: 413px;
@@ -290,6 +295,6 @@
     }
 
     &__hr {
-        border: $borderdark15;
+        @include line();
     }
 }

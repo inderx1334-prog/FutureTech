@@ -2,7 +2,8 @@
 @use '../abstracts/mixins' as *;
 
 .insights {
-    
+    position: relative;
+
     &__tabs-list {
         display: flex;
         justify-content: start;
@@ -25,8 +26,13 @@
         width: 152px;
         height: 57px;
         border: $borderdark15;
+        transition: transform 0.5s ease;
         @include flex ($justify: center);
         @include text ();
+
+        &:hover {
+            background-color: $dark-30;
+        }
 
         @media (min-width: $laptop) {
             width: 201px;
@@ -53,6 +59,20 @@
 
     &__content-item {
         padding: 40px 0;
+        
+        &::before {
+            content: "";
+            @include line();
+            margin-top: -40px;
+
+            @media (min-width: $laptop) {
+                margin-top: -60px;
+            }
+
+            @media (min-width: $desktop) {
+                margin-top: -80px;
+            }
+        }
 
         @media (min-width: $laptop) {
             padding: 60px 0;

@@ -2,7 +2,14 @@
 @use '../abstracts/mixins' as *;
 
 .real-readers {
-    
+    position: relative;
+
+    &__hr {
+        @media (min-width: $laptop) {
+            @include line();
+        }
+    }
+
     &__list {
         @media (min-width: $laptop) {
             @include flex($justify: center);
@@ -18,13 +25,21 @@
     }
 
     &__item {
-        border-top: $borderdark15;
         padding: 40px 0;
         @include flex ($flex-direction: column);
 
+        & + &::before {
+            content: "";
+            @include line();
+            margin-top: -40px;
+
+            @media (min-width: $laptop) {
+                display: none;
+            }
+        }
+
         @media (min-width: $laptop) {
             border-top: none;
-            border-bottom: $borderdark15;
             padding: 60px 0;
 
             &:nth-child(1) {

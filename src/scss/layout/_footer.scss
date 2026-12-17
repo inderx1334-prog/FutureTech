@@ -54,6 +54,12 @@
 
     &__link {
         @include text($line-height: 130%);
+        transition: transform 0.3s ease;
+
+            &:hover {
+               color: $black;
+               background: $dark-40; 
+            }
 
         @media (min-width: $desktop) {
             font-size: 18px;
@@ -165,6 +171,12 @@
 
     &__link-low {
         display: inline-block;
+        transition: transform 0.3s ease;
+
+            &:hover {
+               color: $black;
+               background: $dark-40; 
+            }
         @include text ($line-height: 120%);
 
         @media (min-width: $desktop) {

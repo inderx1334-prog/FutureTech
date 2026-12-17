@@ -65,16 +65,31 @@
 }
 
 .mini-button {   
-        width: 79px;
-        height: 33px;
         border-radius: 100px;
         border: $borderdark15;
         background: $dark-10;
+        transition: 0.3s ease;
         @include flex ($justify: center, $gap:4px);
         @include text ();
 
+        &:hover {
+            background-color: black;
+        }
+
         @media (min-width: $desktop) {
             font-size: 18px;
+        }
+
+        &_insights {
+            border-radius: 100px;
+            padding: 6px 12px;
+            border: $borderdark15;
+            @include text ();
+
+            @media (min-width: $desktop) {
+                font-size: 18px;
+                padding: 8px 16px;
+            }
         }
 }
 

@@ -57,8 +57,9 @@
         @include flex ($justify: center, $align: center, $gap: 4px);
 }
 
-@mixin line($color: $dark-15, $width: 1px) {
-        position: absolute;
+@mixin line($color: $dark-15, $width: 1px, $position: absolute) {
+        position: $position;
+        width: 100vw;
         left: 0;
         right: 0;
         height: $width;
