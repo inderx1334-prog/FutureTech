@@ -13,7 +13,13 @@
     background-color: $dark-08;
     font-family: $inter;
     color: $grey-60;
+    transition: 0.3s ease;
     @include flex ($justify: center, $align: center, $gap: 4px);
+
+    &:hover {
+        color: $white;
+        background-color: black;
+    }
 
     @media (min-width: $desktop) {
         font-size: 18px;
@@ -49,6 +55,19 @@
             border-radius: 10px;
             width: 137px;
             height: 55px;
+        }
+    }
+
+    &_read-full {
+        width: 152px;
+        height: 49px;
+        margin-bottom: 68px;
+
+        @media (min-width: $desktop) {
+            width: 195px;
+            height: 55px;
+            border-radius: 12px;
+            margin-bottom: 55px;
         }
     }
 }
@@ -114,6 +133,30 @@
             @media (min-width: $desktop) {
                 width: 92px;
             }
+        }
+
+        &_information {
+            background: $dark-08;
+            padding: 8px 14px;
+            width: 92px;
+            height: 42px;
+
+            @media (min-width: $desktop) {
+                padding: 10px 24px;
+                width: 130px;
+                height: 54px;
+                font-size: 18px;
+            }
+
+                svg {
+                    width: 26px;
+                    height: 26px;
+
+                    @media (min-width: $desktop) {
+                        width: 34px;
+                        height: 34px;
+                    }
+                }
         }
 }
 

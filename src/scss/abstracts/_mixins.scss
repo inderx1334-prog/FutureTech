@@ -59,9 +59,9 @@
 
 @mixin line($color: $dark-15, $width: 1px, $position: absolute) {
         position: $position;
-        width: 100vw;
         left: 0;
         right: 0;
+        width: 100vw;
         height: $width;
         border: 0;
         background: $color;
