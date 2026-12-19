@@ -1,0 +1,212 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as*;
+
+.similar {
+    padding: 40px 0;
+
+    @media (min-width) {
+        padding: 60px 0;
+    }
+
+    @media (min-width) {
+        padding: 80px 0;
+    }
+
+    &__hr {
+        @include line();
+
+        margin-top: -40px;
+
+        @media (min-width) {
+            margin-top: -60px;
+        }
+
+        @media (min-width) {
+            margin-top: -80px;
+        }
+    }
+
+    &__headercnt {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__title {
+        @include mini-titles ($font-size: 20px, $font-weight: 500);
+
+        @media (min-width: $laptop) {
+            font-size: 22px;
+        }
+
+        @media (min-width: $desktop) {
+            font-size: 28px;
+        }
+    }
+
+    &__content {
+        padding: 40px 0;
+
+        @media (min-width: $laptop) {
+            padding: 60px 0;
+            @include flex ($gap: 40px);
+        }
+
+        @media (min-width: $desktop) {
+            padding: 80px 0;
+        }
+    }
+
+    &__image {
+        @media (min-width: $laptop) {
+            max-width: 515px;
+        }
+        
+        @media (min-width: $desktop) {
+            display: none;
+        }
+
+        &_half {
+            display: none;
+
+            @media (min-width: $desktop) {
+                display: block;
+            }
+        }
+    }
+    
+    &__title {
+        margin-bottom: 6px;
+        @include mini-titles ($font-weight: 600);
+
+        @media (min-width: $laptop) {
+            margin-bottom: 14px;
+            font-size: 24px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        span {
+            display: none;
+
+            @media (min-width: $laptop) {
+                display: inline;
+            }
+        }
+    }
+
+    &__text {
+        @include text ($font-size: 16px);
+
+        @media (min-width: $laptop) {
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-bottom: 50px;
+            font-size: 20px;
+        }
+    }
+
+    &__infos {
+        margin-top: 20px;
+        @include flex ($gap: 20px);
+
+        @media (min-width: $laptop) {
+            gap: 30px;
+        }
+
+        @media (min-width: $desktop) {
+            gap: 50px;
+        }
+    }
+
+    &__sub-title {
+        @include text ($color: $white);
+
+        @media (min-width: $laptop) {
+            font-size: 16px;
+        }
+        
+        @media (min-width: $laptop) {
+            font-size: 18px;
+        } 
+
+        span {
+            color: $grey-60;
+        }
+    }
+
+    &__buttons-content {
+        margin-top: 20px;
+        @include flex ($gap: 60px);
+
+        @media (min-width: $laptop) {
+            gap: 0;
+            justify-content: space-between;
+        }
+
+        @media (min-width: $desktop) {
+        }
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column ;
+        gap: 30px;
+        padding-top: 40px;
+
+        @media (min-width: $laptop) {
+            flex-direction: row;
+            
+        }
+
+        @media (min-width: $desktop) {
+            padding-top: 60px;
+        }
+    }
+
+    &__buttons {
+        @include flex ($gap: 50px);
+    }
+
+    &__likes {
+        display: flex;
+        gap: 8px;
+
+        @media (min-width: $desktop) {
+           gap: 10px; 
+        }
+    }
+
+    &__image-list {
+        border-radius: 10px;
+        width: 358px;
+        height: 185px;
+
+        @media (min-width: $laptop) {
+            width: 406px;
+        }
+
+        @media (min-width: $desktop) {
+            width: 512px;
+            height: 222px;
+        }
+    }
+    
+    &__title-item {
+        margin-top: 16px;
+        margin-bottom: 10px;
+        @include text ($color: $white, $font-size: 16px, $font-weight: 600);
+
+        span {
+            font-weight: 400;
+            font-size: 14px;
+            color: $grey-60;
+        }
+    }
+}
