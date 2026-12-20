@@ -1,0 +1,173 @@
+@use '../base/button' as *;
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.latest {
+
+    &__video-list {
+        @include flex ($flex-direction: column);
+
+        @media (min-width: $laptop) {
+            flex-direction: row;
+            justify-content: center;
+        }
+        &_hidden {
+            display: none;
+
+            @media (min-width: $laptop) {
+                display: flex;
+            }
+        }
+    }
+
+    &__item {
+        padding: 40px 0;
+
+        &:not(:last-child) {
+
+            &::after {
+                content: "";
+                @include line();
+                margin-top: 40px;
+
+                @media (min-width: $laptop) {
+                    display: none;
+                }
+            }
+        }
+
+        @media (min-width: $laptop) {
+            padding: 60px 0;
+            width: 100%;
+            max-width: 417px;
+
+            &:nth-child(1) {
+                padding-right: 30px;
+            }
+            
+            &:nth-child(2) {
+                padding-left: 30px;
+                padding-right: 30px;
+                max-width: 447px;
+                border-left: $borderdark15;
+                border-right: $borderdark15;
+            }
+
+            &:nth-child(3) {
+                padding-left: 30px;
+            }
+        }
+
+        @media (min-width: $desktop) {
+            padding: 80px 0;
+            max-width: 517px;
+
+            &:nth-child(1) {
+                padding-right: 46px;
+            }
+            
+            &:nth-child(2) {
+                max-width: 563px;
+                padding-left: 46px;
+                padding-right: 46px;
+            }
+
+            &:nth-child(3) {
+                padding-left: 46px;
+            }
+        }
+    }
+
+    &__video-play {
+        position: relative;
+        max-width: 358px;
+
+        @media (min-width: $laptop) {
+            max-width: 387px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 471px;
+        }
+    }
+
+    &__play-button {
+        position: absolute;
+        left: 30px;
+        bottom: 30px;
+        width: 50px;
+        height: 50px;
+
+        @media (min-width: $desktop) {
+            width: 60px;
+            height: 60px; 
+        }
+    }
+
+    &__time {
+        position: absolute;
+        right: 30px;
+        bottom: 30px;
+        @include text ();
+
+        @media (min-width: $desktop) {
+            font-size: 18px;
+        }
+    }
+
+    &__video {
+        object-fit: cover;
+        border-radius: 10px;
+        width: 100%;
+        max-width: 358px;
+        height: 208px;
+
+        @media (min-width: $laptop) {
+            max-width: 387px;
+            height: 244px;
+        }
+
+        @media (min-width: $desktop) {
+            border-radius: 12px;
+            max-width: 470px;
+            height: 290px;
+        }
+    }
+
+    &__video-title {
+        margin-top: 20px;
+        margin-bottom: 6px;
+        @include mini-titles ($font-weight: 600, $font-size: 16px, $color: $white);
+        
+        @media (min-width: $laptop) {
+            margin-top: 24px;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        @media (min-width: $desktop) {
+            margin-top: 30px;
+            margin-bottom: 14px;
+            font-size: 22px;
+        }
+    }
+
+    &__video-description {
+        @include text ();
+        margin-bottom: 20px;
+
+        @media (min-width: $laptop) {
+            margin-bottom: 24px;
+            font-size: 16px;
+        }
+        
+        @media (min-width: $desktop) {
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+    }
+
+    &__hr {
+        @include line ();
+    }
+}

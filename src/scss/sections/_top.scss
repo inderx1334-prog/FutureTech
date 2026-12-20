@@ -10,11 +10,10 @@
     }
 
     &__head {
-        padding-bottom: 40px;
+        padding: 40px 0;
         width: 100%;
 
         @media (min-width: $laptop) {
-            padding-bottom: 0;
             padding-right: 60px;
             max-width: 473px;
         }
@@ -148,16 +147,13 @@
     }
 
     &__hr {
-        @media (min-width: $laptop) {
-            @include line();
-        }
+        @include line();
     }
 
     &__info {
-        padding-top: 40px;
+        padding: 40px 0;
 
         @media (min-width: $laptop) {
-            padding-top: 0;
             padding: 60px 0 60px 60px;
             border-left: $borderdark15;
         }
