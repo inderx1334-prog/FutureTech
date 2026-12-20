@@ -14,6 +14,21 @@
         padding-top: 130px;
         padding-bottom: 150px;
     }
+
+    &_res {
+        padding-top: 40px;
+        padding-bottom: 0;
+
+        @media (min-width: $laptop) {
+            padding-top: 80px;
+            padding-bottom: 0;
+        }
+
+        @media (min-width: $desktop) {
+            padding-top: 130px;
+            padding-bottom: 0;
+        }
+    }
 }
 
 .main-title {
@@ -66,6 +81,18 @@
     display: flex;
     align-items: center;
     gap: 60px;
+
+    &_res {
+        margin-bottom: 40px;
+
+        @media (min-width: $laptop) {
+            margin-bottom: 100px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-bottom: 130px;
+        }
+    }
 }
 
 .text {
@@ -97,6 +124,119 @@
             @media (min-width: $laptop) {
                 display: inline;
             }
+        }
+    }
+
+    &_res {
+        span {
+            display: none;
+
+            @media (min-width: $laptop) {
+                display: inline;
+            }
+        }
+    }
+}
+
+.minhr {
+    @include line ();
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+
+    &__card {
+        padding: 20px 0;
+        width: 100%;
+        max-width: 179px;
+
+        &:nth-child(1){
+            border-right: $borderdark15;
+            &::after {
+                content: '';
+                @include line();
+                margin-top: 40px;
+                
+                @media (min-width: $laptop) {
+                    display: none;
+                }
+            }
+        }
+
+        &:nth-child(3) {
+            border-right: $borderdark15;
+        }
+
+        @media (min-width: $laptop) {
+            padding: 60px 0;
+            max-width: 244px;
+
+            &:nth-child(2) {
+                border-right: $borderdark15;
+            }
+
+            &:nth-child(2), &:nth-child(3) {
+                max-width: 344px;
+            }
+
+            &:nth-child(1), &:nth-child(4) {
+                max-width: 294px;
+            }
+        }
+
+        @media (min-width: $desktop) {
+            padding: 80px 0;
+
+            &:nth-child(2), &:nth-child(3) {
+                max-width: 439px;
+            }
+
+            &:nth-child(1), &:nth-child(4) {
+                max-width: 359px;
+            }
+
+            &:nth-child(1) {
+                padding-right: 80px;
+            }
+
+            &:nth-child(4) {
+                padding-left: 80px;
+            }
+        }
+    }
+
+    &__number {
+        @include mini-titles($font-size: 24px, $font-weight: 600);
+
+        @media (min-width: $laptop) {
+            font-size: 40px;
+        }
+
+        @media (min-width: $desktop) {
+            font-size: 60px;
+        }
+    }
+    
+    &__plus {
+        color: $yellow-55;
+    }
+    
+    &__textstat {
+        display: inline-block;
+
+        @include text ();
+
+        @media (min-width: $laptop) {
+            margin-top: 6px;
+            font-size: 16px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-top: 10px;
+            font-size: 18px;
         }
     }
 }

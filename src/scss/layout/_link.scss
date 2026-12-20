@@ -167,13 +167,30 @@
 
     &_listen {
         max-width: 358px;
+        padding: 14px 20px;
+        height: 49px;
 
         @media (min-width: $laptop) {
             max-width: 157px;
         }
 
         @media (min-width: $desktop) {
+            border-radius: 12px;
+            padding: 18px 24px;
             max-width: 201px;
+            height: 63px;
+        }
+    }
+
+    &_resources-item {
+        max-width: 358px;
+
+        @media (min-width: $laptop) {
+            max-width: 191px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 243px;
         }
     }
 }

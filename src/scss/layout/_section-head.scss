@@ -70,3 +70,60 @@
         }
     }
 }
+
+.headbuttons {
+    width: 100%;
+    max-width: 362px;
+    height: 73px;
+    border-radius: 10px;
+    padding: 10px;
+    border: $borderdark15;
+    background: $dark-08;
+    @include flex ($justify:center ,$gap: 10px);
+
+    @media (min-width: $laptop) {
+        max-width: 361px;
+    }
+
+    @media (min-width: $desktop) {
+        max-width: 495px;
+        height: 83px;
+    }
+
+    &__button {
+        width: 100%;
+        max-width: 107px;
+        height: 49px;
+        border: $borderdark15;
+        border-radius: 8px;
+        transition: 0.3s ease;
+        @include text ();
+        
+        &:hover {
+            color: $white;
+            background-color: black;
+        }
+
+        @media (min-width: $laptop) {
+            max-width: 95px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 140px;
+            font-size: 18px;
+        }
+
+        &_whitepapers {
+            background: $dark-15;
+            color: $white;
+
+            @media (min-width: $laptop) {
+                max-width: 128px;
+            }
+
+            @media (min-width: $desktop) {
+                max-width: 179px;
+            }
+        }
+    }
+}
