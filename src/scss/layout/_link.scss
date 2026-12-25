@@ -58,10 +58,16 @@
     }
     
     &_footer {
+        background: $dark-08;
         max-width: 156px;
         
         @media (min-width: $desktop) {
             max-width: 198px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 198px;
+            height: 37px;
         }
     }
     

@@ -60,6 +60,10 @@
             font-size: 18px;
             max-width: 519px;
         }
+
+        &--hide {
+            display: none;
+        }
     }
 
     &__list {
@@ -125,7 +129,6 @@
             border-bottom: none;
             padding-bottom: 0px;
             margin-bottom: 0px;
-
         }
     }
     
