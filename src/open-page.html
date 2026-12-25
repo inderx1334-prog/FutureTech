@@ -32,7 +32,7 @@
                     <a href="podcast.html" class="header__link">Podcasts</a>
                     <a href="resources.html" class="header__link">Resources</a>
                 </nav>
-                <button class="burger">
+                <button class="header__burger" type="button" aria-label="Меню" aria-expanded="false">
                     <svg class="icon icon_bars-3">
                         <use href="assets/icons.svg#bars_3_bottom_right"></use>
                     </svg>
@@ -202,12 +202,14 @@
                                     <button class="mini-button">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#grey-heart"></use>
+                                            <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         2.2k
                                     </button>
                                     <button class="mini-button">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#paper-airplane"></use>
+                                            <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         60
                                     </button>
@@ -216,6 +218,7 @@
                                     Read more
                                     <svg class="icon icon_arrow">
                                         <use href="assets/icons.svg#arrow_up_right"></use>
+                                        <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                     </svg>
                                 </a>
                             </div>
@@ -231,6 +234,7 @@
                                     <button class="mini-button">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#grey-heart"></use>
+                                            <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         6k
                                     </button>
@@ -260,6 +264,7 @@
                             <button class="mini-button">
                                 <svg class="icon icon_red-heart">
                                     <use href="assets/icons.svg#grey-heart"></use>
+                                    <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                 </svg>
                                 10k
                             </button>
@@ -444,5 +449,8 @@
             </div>
         </div>
     </footer>
+    <script src="js/main.js" defer></script>
+    <script src="js/burger.js" defer></script>
+    <script src="js/counters.js" defer></script>
 </body>
 </html>

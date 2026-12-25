@@ -207,6 +207,7 @@
         margin-top: 20px;
         @include flex ($gap: 8px);
 
+
         @media (min-width: $desktop) {
             gap: 10px;
         }
@@ -222,6 +223,21 @@
         @media (min-width: $desktop) {
             font-size: 18px;
             padding: 8px 16px;
+        }
+    }
+
+    .heart-red {
+        display: none;
+    }
+
+    .mini-button:hover,
+    .mini-button:focus-visible {
+        .heart-grey {
+            display: none;
+        }
+
+        .heart-red {
+            display: inline;
         }
     }
 }

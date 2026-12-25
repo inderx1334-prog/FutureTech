@@ -116,7 +116,8 @@
 }
 
 .mini-button {   
-        width: 73px;
+        width: 100%;
+        max-width: 81px;
         height: 33px;
         border-radius: 100px;
         border: $borderdark15;
@@ -130,7 +131,7 @@
         }
 
         @media (min-width: $desktop) {
-            width: 87px;
+            max-width: 100px;
             height: 43px;
             font-size: 18px;
         }
@@ -149,43 +150,43 @@
 
         &_heart {
             @media (min-width: $laptop) {
-                width: 73px;
+                max-width: 100px;
             }
             
             @media (min-width: $desktop) {
-                width: 87px;
+                max-width: 120px;
             }
         }
 
         &_airplane {
             @media (min-width: $laptop) {
-                width: 77px;
+                max-width: 100px;
             }
             
             @media (min-width: $desktop) {
-                width: 92px;
+                max-width: 120px;
             }
         }
 
         &_information {
             background: $dark-08;
             padding: 8px 14px;
-            width: 92px;
+            max-width: 92px;
             height: 42px;
 
             @media (min-width: $desktop) {
                 padding: 10px 24px;
-                width: 130px;
+                max-width: 130px;
                 height: 54px;
                 font-size: 18px;
             }
 
                 svg {
-                    width: 26px;
+                    max-width: 26px;
                     height: 26px;
 
                     @media (min-width: $desktop) {
-                        width: 34px;
+                        max-width: 34px;
                         height: 34px;
                     }
                 }

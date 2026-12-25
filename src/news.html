@@ -32,7 +32,7 @@
                     <a href="podcast.html" class="header__link">Podcasts</a>
                     <a href="resources.html" class="header__link">Resources</a>
                 </nav>
-                <button class="burger">
+                <button class="header__burger" type="button" aria-label="Меню" aria-expanded="false">
                     <svg class="icon icon_bars-3">
                         <use href="assets/icons.svg#bars_3_bottom_right"></use>
                     </svg>
@@ -88,6 +88,7 @@
                                 <button class="mini-button mini-button_heart">
                                     <svg class="icon icon_red-heart">
                                         <use href="assets/icons.svg#grey-heart"></use>
+                                        <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                     </svg>
                                     2.2k
                                 </button>
@@ -114,6 +115,7 @@
                                     <button class="mini-button">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#grey-heart"></use>
+                                            <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         2.2k
                                     </button>
@@ -143,6 +145,7 @@
                                     <button class="mini-button">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#grey-heart"></use>
+                                            <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         6k
                                     </button>
@@ -172,6 +175,7 @@
                                     <button class="mini-button">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#grey-heart"></use>
+                                            <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         10k
                                     </button>
@@ -192,7 +196,8 @@
                         </li>
                 </ul>
             </div>
-        <section class="insights">
+    </section>
+    <section class="insights">
             <div class="section-head">
                 <div class="container">
                     <div class="head-content">
@@ -308,6 +313,7 @@
                                     <button class="insights__mini-button">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#grey-heart"></use>
+                                            <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         32k
                                     </button>
@@ -358,6 +364,7 @@
                                     <button class="insights__mini-button">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#grey-heart"></use>
+                                            <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         20k
                                     </button>
@@ -370,6 +377,7 @@
                                     <button class="insights__mini-button">
                                         <svg class="icon icon_red-heart">
                                             <use href="assets/icons.svg#paper-airplane"></use>
+                                            <use class="heart-red" href="assets/icons.svg#red-heart"></use>
                                         </svg>
                                         12
                                     </button>
@@ -406,7 +414,7 @@
             <div class="container">
                 <ul class="videos__video-list">
                     <li class="videos__item">
-                        <video class="videos__video" preload="none" poster="assets/images/videos/Sub Container.png"></video>
+                        <video class="videos__video" preload="none" src="assets/video/【LOTR】Seven Wounds _ The Fall of Fingolfin.mp4" poster="assets/images/videos/Sub Container.png"></video>
                         <h3 class="videos__video-title">
                             Breaking the Silence: Mental Health Awareness in the Workplace
                         </h3>
@@ -416,7 +424,7 @@
                         </p>
                     </li>
                     <li class="videos__item">
-                        <video class="videos__video" src="" poster="assets/images/videos/Sub Container(1).png"></video>
+                        <video src="assets/video/Природа HD Качество _ Короткое Видео.mp4" class="videos__video" poster="assets/images/videos/Sub Container(1).png"></video>
                         <h3 class="videos__video-title">
                             Revolutionizing Investment Strategies
                         </h3>
@@ -426,7 +434,7 @@
                         </p>
                     </li>
                     <li class="videos__item">
-                        <video class="videos__video" src="" poster="assets/images/videos/Sub Container(2).png"></video>
+                        <video src="assets/video/КАМИН. короткое видео.mp4" class="videos__video" poster="assets/images/videos/Sub Container(2).png"></video>
                         <h3 class="videos__video-title">
                             Mars Exploration: Unveiling Alien Landscapes
                         </h3>
@@ -436,7 +444,7 @@
                         </p>
                     </li>
                     <li class="videos__item">
-                        <video class="videos__video" src="" poster="assets/images/videos/Sub Container(3).png"></video>
+                        <video src="assets/video/Неожиданная встреча🤯✨.mp4" class="videos__video" poster="assets/images/videos/Sub Container(3).png"></video>
                         <h3 class="videos__video-title">
                             Blockchain Explained: A Revolution in Finance
                         </h3>
@@ -610,5 +618,9 @@
             </div>
         </div>
     </footer>
+    <script src="js/main.js" defer></script>
+    <script src="js/burger.js" defer></script>
+    <script src="js/counters.js" defer></script>
+    <script src="js/video.js" defer></script>
 </body>
 </html>

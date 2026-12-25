@@ -7,6 +7,7 @@
     background: $dark-10;
     border-top: $borderdark15;
     border-bottom: $borderdark15;
+    position: relative;
 
     &__row {
         display: flex;
@@ -80,6 +81,46 @@
     &__burger {
         @media (min-width: $laptop) {
             display: none;
+        }
+    }
+
+    &__burger {
+        margin-left: auto; // прижимает бургер вправо
+    }
+
+    @media (max-width: ($laptop - 1)) {
+        &__menu_open {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            z-index: 10;
+            padding: 20px;
+            background: $dark-10;
+            border-bottom: $borderdark15;
+        }
+    }
+
+    @media (min-width: $laptop) {
+        &__link_contact {
+            display: none; // на больших экранах есть отдельная кнопка
+        }
+    }
+
+    &__menu-contact {
+        padding: 12px 24px;
+        border-radius: 6px;
+        background: #ffd11a; // жёлтый, замените на свою переменную
+        color: #141414;
+        font-size: 14px;
+        text-decoration: none;
+
+        @media (min-width: $laptop) {
+            display: none; // на больших экранах есть своя кнопка
         }
     }
 }

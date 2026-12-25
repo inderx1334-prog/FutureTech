@@ -136,6 +136,7 @@
     &__likes {
         display: flex;
         gap: 8px;
+        width: 100%;
 
         @media (min-width: $desktop) {
            gap: 10px; 
@@ -166,6 +167,21 @@
             font-weight: 400;
             font-size: 14px;
             color: $grey-60;
+        }
+    }
+
+    .heart-red {
+        display: none;
+    }
+
+    .mini-button:hover,
+    .mini-button:focus-visible {
+        .heart-grey {
+            display: none;
+        }
+
+        .heart-red {
+            display: inline;
         }
     }
 }
