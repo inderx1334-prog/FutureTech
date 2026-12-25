@@ -267,4 +267,20 @@
             max-width: 197px;
         }
     }
+
+    &_ask {
+        margin-top: 24px;
+        max-width: 358px;
+
+        @media (min-width: $laptop) {
+            margin-top: 30px;
+            max-width: 140px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-top: 50px;
+            max-width: 179px;
+            height: 63px;
+        }
+    }
 }
