@@ -59,15 +59,44 @@
     
     &_footer {
         background: $dark-08;
-        max-width: 156px;
-        
-        @media (min-width: $desktop) {
-            max-width: 198px;
+        height: 37px;
+        font-size: 14px;
+
+        &:nth-child(1) {
+            max-width: 130px;
+        }
+
+        &:nth-child(2) {
+            max-width: 97px;
+        }
+
+        &:nth-child(3) {
+            max-width: 100px;
+        }
+            
+        &:nth-child(4) {
+            max-width: 156px;
         }
 
         @media (min-width: $desktop) {
-            max-width: 198px;
             height: 37px;
+            font-size: 14px;
+
+            &:nth-child(1) {
+                max-width: 170px;
+            }
+
+            &:nth-child(2) {
+                max-width: 127px;
+            }
+
+            &:nth-child(3) {
+                max-width: 130px;
+            }
+            
+            &:nth-child(4) {
+                max-width: 200px;
+            }
         }
     }
     

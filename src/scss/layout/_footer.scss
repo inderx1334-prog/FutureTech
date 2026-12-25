@@ -113,7 +113,10 @@
         flex-direction: column;
         gap: 8px;
         width: 100%;
-        max-width: 216px;
+        
+        @media (min-width: $laptop) {
+            max-width: 216px;
+        }
     }
 
     &__buttons {
