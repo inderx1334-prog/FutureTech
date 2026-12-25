@@ -3,6 +3,7 @@
 
 .button {
     border-radius: 8px;
+    width: 100%;
     font-size: 14px;
     font-weight: 400;
     font-size: 14px;
@@ -68,6 +69,37 @@
             height: 55px;
             border-radius: 12px;
             margin-bottom: 55px;
+        }
+    }
+
+    &_submit {
+        margin-top: 20px;
+        border-radius: 8px;
+        padding: 14px 34px;
+        max-width: 318px;
+        height: 52px;
+        background-color: $yellow-55;
+        transition: all 1s;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 171%;
+        color: $dark-08;
+        font-family: $inter;
+
+        @media(min-width:$laptop) {
+            margin-top: 0;
+            max-width: 103px;
+        }
+
+        @media(min-width:$desktop) {
+            padding: 18px 46px;
+            max-width: 137px;
+            height: 60px;
+        }
+        
+        &:hover {
+            color: $black;
+            background: $yellow-70;
         }
     }
 }

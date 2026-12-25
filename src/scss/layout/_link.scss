@@ -11,7 +11,7 @@
     line-height: 150%; 
     letter-spacing: -0.03em; 
     border: 1px solid $dark-15;
-    background-color: $dark-08;
+    background-color: $dark-10;
     font-family: $inter; 
     color: $grey-60;
     transition: background-color 0.3s ease;
@@ -23,15 +23,40 @@
     }
 
     @media (min-width: $laptop) {
-        width: 201px;
+        max-width: 201px;
     }
 
     @media (min-width: $desktop) {
-        width: 277px;
+        max-width: 277px;
         font-size: 18px;
         height: 63px;
     }
 
+    &_contact {
+        display: none;
+
+        @media (min-width: $laptop) {
+            display: flex;
+            width: 103px;
+            height: 41px;
+            border-radius: 6px;
+            font-weight: 500;
+            color: $dark-08;
+            background-color: $yellow-55;
+            transition: all 1s;
+
+            &:hover {
+                background: $yellow-80;
+            }
+        }
+
+        @media (min-width: $desktop) {
+            border-radius: 10px;
+            width: 137px;
+            height: 55px;
+        }
+    }
+    
     &_footer {
         max-width: 156px;
         
@@ -191,6 +216,55 @@
 
         @media (min-width: $desktop) {
             max-width: 243px;
+        }
+    }
+
+    &__list {
+        max-width: 174px;
+
+        @media (min-width: $laptop) {
+            max-width: 188px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 226px;
+        }
+
+        &_listdark {
+            background-color: $dark-08;
+        }
+    }
+
+    &_contact-site {
+        margin-bottom: 10px;
+        max-width: 229px;
+
+        @media (min-width: $laptop) {
+            max-width: 201px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-bottom: 15px;
+            max-width: 294px;
+        }
+    }
+
+    &_number {
+        max-width: 182px;
+
+        @media (min-width: $desktop) {
+            max-width: 233px;
+        }
+    }
+
+    &_directions {
+        
+        @media (min-width: $laptop) {
+            max-width: 153px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 197px;
         }
     }
 }

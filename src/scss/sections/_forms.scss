@@ -1,0 +1,390 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.forms {
+
+    &__forms {
+        @media (min-width: $laptop) {
+            @include flex();
+        }
+    }
+
+    &__hr {
+        @include line();
+    }
+    
+    &__list {
+
+        @media (min-width: $laptop) {
+            @include flex ($align: flex-start, $justify: center);
+        }
+    }
+    
+    &__link-item {
+        padding: 20px 0;
+        width: 100%;
+        border-bottom: $borderdark15;
+        @include flex ($flex-direction: column, $align: flex-start);
+
+        @media (min-width: $laptop) {
+            border-bottom: none;
+            padding: 60px 0;
+
+            &:nth-child(1) {
+                padding-right: 30px;
+            }
+
+            &:nth-child(2), &:nth-child(3) {
+                border-left: $borderdark15;
+                border-right: $borderdark15;
+                padding-left: 30px;
+                padding-right: 30px;
+            }
+
+            &:nth-child(4) {
+                padding-left: 30px;
+                padding-bottom: 121px;
+            }
+        }
+
+        @media (min-width: $desktop) {
+            padding: 80px 0;
+
+            &:nth-child(1) {
+                padding-right: 50px;
+            }
+
+            &:nth-child(2), &:nth-child(3) {
+                border-left: $borderdark15;
+                border-right: $borderdark15;
+                padding-left: 50px;
+                padding-right: 50px;
+                max-width: 424px;
+            }
+
+            &:nth-child(3) {
+                padding-bottom: 89px;
+            }
+
+            &:nth-child(4) {
+                padding-left: 50px;
+                padding-bottom: 170px;
+            }
+        }
+
+        &:nth-last-child(1) {
+            border-bottom: none;
+        }
+    }
+
+    &__links {
+        width: 100%;
+        margin-left: 50px;
+
+        @media (min-width: $laptop) {
+            margin-left: 0;
+        }
+    }
+
+    &__subtitle {
+        margin-bottom: 20px;
+        @include mini-titles($font-size:16px, $line-height: 130%);
+    
+        @media (min-width: $laptop) {
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-bottom: 50px;
+            font-size: 20px;
+        }
+    
+    }
+
+    &__address {
+        max-width: 308px;
+        margin-bottom: 12px;
+        @include text($font-size: 16px);
+
+        @media (min-width: $laptop) {
+            max-width: 275px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 324px;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+    }
+
+    &__box {
+        margin-left: 50px;
+        display: flex;
+        gap: 10px;
+
+        @media (min-width: $laptop) {
+            margin-left: 0;
+        }
+    }
+
+    &__link-image {
+        border: $borderdark15;
+        border-radius: 6px;
+        padding: 14px 24px;
+        width: 96px;
+        height: 48px;
+        background: $dark-10;
+        @include flex ($justify: center, $align: center);
+    }
+
+    &__titles {
+        padding: 40px 0;
+        border-bottom: $borderdark15;
+
+        @media (min-width: $laptop) {
+            padding-right: 60px;
+            border-bottom: none;
+            @include flex($flex-direction: column, $align: flex-start);
+        }
+
+        @media (min-width: $desktop) {
+            padding-right: 80px;
+        }
+    }
+
+    &__title {
+        margin-top: 20px;
+        @include main-title($font-size: 28px, $line-height: 130%);
+
+        @media (min-width: $laptop) {
+            max-width: 412px;
+            margin-top: 30px;
+            font-size: 44px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-top: 50px;
+            font-size: 58px;
+            max-width: 519px;
+        }
+    }
+    
+    &__form {
+        padding: 40px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        @media (min-width: $laptop) {
+            border-left: $borderdark15;
+            padding: 60px 0 60px 60px;
+            max-width: 808px;
+            @include flex();
+            flex-wrap: wrap;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 997px;
+            padding: 80px 0 80px 80px;
+        }
+    }
+
+    &__field {
+        
+        @media (min-width: $laptop) {
+            width: 100%;
+            max-width: 346px;
+            margin-bottom: 30px;
+            
+            &:nth-child(1),&:nth-child(3) {
+                margin-right: 50px;
+            }
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 433px;
+            margin-bottom: 30px;
+        }
+
+        &--message {
+            @media (min-width: $laptop) {
+                max-width: 100%;
+            }
+        }
+
+        &--checkbox {
+            
+            
+            @media (min-width: $laptop) {
+                max-width: 100%;
+                display: flex;
+                justify-content: space-between;
+            }
+        }
+    }
+
+    &__label {
+        @include mini-titles ($font-size: 16px);
+
+        @media (min-width: $desktop) {
+            font-size: 18px;
+        }
+    }
+
+    &__input {
+        margin-top: 12px;
+        border: $borderdark15;
+        border-radius: 6px;
+        padding: 16px;
+        width: 100%;
+        max-width: 318px;
+        height: 53px;
+        box-shadow: 0 0 0 3px #191919;
+        background: $dark-10;
+
+        @media (min-width: $laptop) {
+            max-width: 349px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 433px;
+            height: 67px;
+            padding: 20px;
+        }
+
+        &--phone {
+            margin-top: 0;
+            max-width: 228px;
+
+            @media (min-width: $laptop) {
+                max-width: 259px;
+            }
+
+            @media (min-width: $desktop) {
+                max-width: 317px;
+            }
+        }
+    }
+
+    &__country {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        z-index: 0;
+        position: relative;
+        border: $borderdark15;
+        border-radius: 7px;
+        padding: 10px 12px;
+        width: 100%;
+        max-width: 78px;
+        height: 53px;
+        background: $dark-10;
+
+        @media (min-width: $laptop) {
+
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 100px;
+            height: 67px;
+            padding: 8px 18px;
+        }
+    }
+
+    &__flag {
+        display: block;
+        flex-shrink: 0;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+    }
+    
+    &__country .icon_arrow-down {
+        width: 20px;
+        height: 20px;
+    }
+
+    &__select {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        cursor: pointer;
+    }
+
+    &__phone {
+        display: flex;
+        flex-direction: row;
+        margin-top: 12px;
+        gap: 12px;
+    }
+
+    &__message {
+        border: $borderdark15;
+        border-radius: 6px;
+        padding: 16px;
+        width: 100%;
+        max-width: 318px;
+        height: 127px;
+        background: $dark-10;
+        margin-top: 12px;
+
+        @media (min-width: $laptop) {
+            max-width: 748px;
+            height: 163px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 917px;
+        }
+    }
+
+    &__checkbox {
+        appearance: none;
+        flex-shrink: 0;
+        margin: 0;
+        border: $borderdark15;
+        border-radius: 4px;
+        width: 24px;
+        height: 24px;
+        background: $dark-10;
+        cursor: pointer;
+
+        &:checked {
+            background: #ffd119;
+            box-shadow: inset 0 0 0 4px $dark-10;
+        }
+
+        &:focus-visible {
+            outline: 2px solid #ffd119;
+            outline-offset: 1px;
+        }
+        
+        @media (min-width: $desktop) {
+            width: 28px;
+            height: 28px;
+        }
+    }
+
+    &__agree {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+
+        span {
+            max-width: 266px;
+            @include text($color: $white);
+
+            @media (min-width: $laptop) {
+                max-width: 466px;
+                font-size: 16px;
+            }
+
+            @media (min-width: $desktop) {
+                font-size: 18px;
+            }
+        }
+    }
+}

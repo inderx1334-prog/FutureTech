@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <section class="subscribe">
+        <div class="container">
+            <a href="#" title="Subscribe to our Newsletter" class="subscribe__link">
+                <span class="subscribe__mobileText">Subscribe to our Newsletter For Blogs and Resources</span>
+                <span class="subscribe__laptopText">Subscribe to our Newsletter For New & latest Blogs and Resources</span>
+                <svg class="icon icon_arrow">
+                    <use href="assets/icons.svg#arrow_up_right"></use>
+                </svg>
+            </a>
+        </div>
+    </section>
+    <header class="header">
+        <div class="container">
+            <div class="header__row">
+                <a href="index.html" title="Logo" class="header__logo">
+                    <svg class="icon icon_logo">
+                        <use href="assets/icons.svg#logo"></use>
+                    </svg>
+                </a>
+                <nav class="header__menu">
+                    <a href="index.html" class="header__link">Home</a>
+                    <a href="news.html" class="header__link">News</a>
+                    <a href="podcast.html" class="header__link">Podcasts</a>
+                    <a href="resources.html" class="header__link">Resources</a>
+                </nav>
+                <button class="burger">
+                    <svg class="icon icon_bars-3">
+                        <use href="assets/icons.svg#bars_3_bottom_right"></use>
+                    </svg>
+                </button>
+                <a class="link link_contact" href="contact.html">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <section class="forms">
+            <div class="container">
+                <ul class="forms__list">
+                    <li class="forms__link-item">
+                        <h3 class="forms__subtitle">General Inquiries</h3>
+                        <div class="forms__links">
+                            <a class="link link_contact-site" href="#">
+                                contact@ai-podcasts.com
+                                <svg class="icon icon_arrow">
+                                    <use href="assets/icons.svg#arrow_up_right"></use>
+                                </svg>
+                            </a>
+                            <a class="link link_number" href="#">
+                                +1 (123) 456-7890
+                                <svg class="icon icon_arrow">
+                                    <use href="assets/icons.svg#arrow_up_right"></use>
+                                </svg>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="forms__link-item">
+                        <h3 class="forms__subtitle">Technical Support</h3>
+                        <div class="forms__links">
+                            <a class="link link_contact-site" href="#">
+                                contact@ai-podcasts.com
+                                <svg class="icon icon_arrow">
+                                    <use href="assets/icons.svg#arrow_up_right"></use>
+                                </svg>
+                            </a>
+                            <a class="link link_number" href="#">
+                                +1 (123) 456-7890
+                                <svg class="icon icon_arrow">
+                                    <use href="assets/icons.svg#arrow_up_right"></use>
+                                </svg>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="forms__link-item">
+                        <h3 class="forms__subtitle">Our Office</h3>
+                        <div class="forms__links">
+                            <p class="forms__address">
+                                Address: 123 AI Tech Avenue, Techville, 54321
+                            </p>
+                            <a class="link link_directions" href="#">
+                                Get Directions
+                                <svg class="icon icon_arrow">
+                                    <use href="assets/icons.svg#arrow_up_right"></use>
+                                </svg>
+                            </a>
+                        </div>
+                    </li>
+                    <li class="forms__link-item">
+                        <h3 class="forms__subtitle">Connect with Us</h3>
+                        <div class="forms__box">
+                            <a href="#" class="link forms__link-image">
+                                <svg class="icon icon_arrow">
+                                    <use href="assets/icons.svg#bird"></use>
+                                </svg>
+                            </a>
+                            <a href="#" class="link forms__link-image">
+                                <svg class="icon icon_arrow">
+                                    <use href="assets/icons.svg#circle"></use>
+                                </svg>
+                            </a>
+                            <a href="#" class="link forms__link-image">
+                                <svg class="icon icon_arrow">
+                                    <use href="assets/icons.svg#in"></use>
+                                </svg>
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+                <div class="forms__hr"></div>
+                <div class="forms__forms">
+                    <div class="forms__titles">
+                        <svg class="icon icon_four-circles">
+                            <use href="assets/icons.svg#four-circles"></use>
+                        </svg>
+                        <h2 class="forms__title">Get in Touch with AI Podcasts</h2>
+                    </div>
+                    <form class="forms__form" action="#" method="post">
+                        <div class="forms__field">
+                            <label class="forms__label" for="first-name">First Name</label>
+                            <input class="forms__input" type="text" id="first-name" name="first_name" placeholder="Enter First Name" autocomplete="given-name" required>
+                        </div>
+                        <div class="forms__field">
+                            <label class="forms__label" for="last-name">Last Name</label>
+                            <input class="forms__input" type="text" id="last-name" name="last_name" placeholder="Enter Last Name" autocomplete="family-name" required>
+                        </div>
+                        <div class="forms__field">
+                            <label class="forms__label" for="email">Email</label>
+                            <input class="forms__input" type="email" id="email" name="email" placeholder="Enter your Email" autocomplete="email" required>
+                        </div>
+                        <div class="forms__field">
+                            <label class="forms__label" for="phone">Phone Number</label>
+                            <div class="forms__phone">
+                                <div class="forms__country">
+                                    <svg class="forms__flag" aria-hidden="true">
+                                        <use id="flag" href="assets/flags.svg#in"></use>
+                                    </svg>
+                                    <svg class="icon icon_arrow-down" aria-hidden="true">
+                                        <use href="assets/icons.svg#arrow-down"></use>
+                                    </svg>
+                                    <select class="forms__select" name="country_code" id="country" aria-label="Country code">
+                                        <option value="+91" data-flag="in">India +91</option>
+                                        <option value="+7" data-flag="ru">Russia +7</option>
+                                        <option value="+31" data-flag="nl">Netherlands +31</option>
+                                        <option value="+49" data-flag="de">Germany +49</option>
+                                        <option value="+33" data-flag="fr">France +33</option>
+                                        <option value="+1" data-flag="us">USA +1</option>
+                                    </select>
+                                </div>
+                                <input class="forms__input forms__input--phone" type="tel" id="phone" name="phone" placeholder="Enter Phone Number" autocomplete="tel-national" required>
+                            </div>
+                        </div>
+                        <div class="forms__field forms__field--message">
+                            <label class="forms__label" for="message">Message</label>
+                            <textarea class="forms__message" id="message" name="message" placeholder="Enter your Message" required></textarea>
+                        </div>
+                        <div class="forms__field forms__field--checkbox">
+                            <label class="forms__agree">
+                                <input class="forms__checkbox" type="checkbox" name="agree" required>
+                                <span>I agree with Terms of Use and Privacy Policy</span>
+                            </label>
+                            <button class="button button_submit" type="submit">Send</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section class="FAQs">
+            <div class="container"></div>
+        </section>
+        <section class="cta">
+            <div class="container">
+                <div class="cta__top-content">
+                    <div class="cta__logotype">
+                        <svg class="icon icon_logo-notext">
+                            <use href="assets/icons.svg#logo-no-text"></use>
+                        </svg>
+                        <h4 class="cta__heading cta__heading_log">Learn, Connect, and Innovate</h4>
+                    </div>
+                    <div class="cta__titles">
+                        <h4 class="cta__heading">Learn, Connect, and Innovate</h4>
+                        <h2 class="cta__title">
+                            Be Part of the Future Tech Revolution
+                        </h2>
+                        <p class="cta__text">
+                            Immerse yourself in the world of future technology. 
+                            Explore our comprehensive resources.
+                        </p>
+                    </div>
+                </div>
+                <ul class="cta__list">
+                    <li class="cta__item">
+                        <div class="cta__top">
+                            <h4 class="cta__mini-title">Resource Access</h4>
+                            <svg class="icon icon_arrow-circle cta__icon-trans">
+                                <use href="assets/icons.svg#arrow-up-right-circle"></use>
+                            </svg>
+                        </div>
+                        <p class="cta__text">
+                            Visitors can access a wide range of resources, 
+                            including ebooks, whitepapers, reports.
+                        </p>
+                    </li>
+                    <li class="cta__item">
+                        <div class="cta__top">
+                            <h4 class="cta__mini-title">Community Forum</h4>
+                            <svg class="icon icon_arrow-circle cta__icon-trans">
+                                <use href="assets/icons.svg#arrow-up-right-circle"></use>
+                            </svg>
+                        </div>
+                        <p class="cta__text">
+                            Join our active community forum to discuss industry 
+                            trends and collaborate with peers.
+                        </p>                        
+                    </li>
+                    <li class="cta__item">
+                        <div class="cta__top">
+                            <h4 class="cta__mini-title">Tech Events</h4>
+                            <svg class="icon icon_arrow-circle cta__icon-trans">
+                                <use href="assets/icons.svg#arrow-up-right-circle"></use>
+                            </svg>
+                        </div>
+                        <p class="cta__text">
+                            Stay updated on upcoming tech events, webinars and conferences 
+                            to enhance your knowledge.
+                        </p> 
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__main">
+                <nav class="footer__menu">
+                    <h4 class="footer__title">Home</h4>
+                    <a href="#" class="footer__link">Features</a>
+                    <a href="#" class="footer__link">Blogs</a>
+                    <a href="#" class="footer__link">Resources 
+                        <span class="footer__new">New</span>
+                    </a>
+                    <a href="#" class="footer__link">Testimonials</a>
+                    <a href="#" class="footer__link">Contact Us</a>
+                    <a href="#" class="footer__link">Newsletter</a>
+                </nav>
+                <nav class="footer__menu">
+                    <h4 class="footer__title">News</h4>
+                    <a href="" class="footer__link">Trending Stories</a>
+                    <a href="" class="footer__link">Featured Videos</a>
+                    <a href="" class="footer__link">Technology</a>
+                    <a href="" class="footer__link">Health</a>
+                    <a href="" class="footer__link">Politics</a>
+                    <a href="" class="footer__link">Environment</a>
+                </nav>
+                <nav class="footer__menu">
+                    <h4 class="footer__title">Podcasts</h4>
+                    <a href="" class="footer__link">AI Revolution</a>
+                    <a href="" class="footer__link">AI Revolution
+                        <span class="footer__new">New</span>
+                    </a>
+                    <a href="" class="footer__link">TechTalk AI</a>
+                    <a href="" class="footer__link">AI Conversations</a>
+                </nav>
+                <nav class="footer__menu">
+                    <h4 class="footer__title">Blogs</h4>
+                    <a href="" class="footer__link">Quantum Computing</a>
+                    <a href="" class="footer__link">AI Ethics</a>
+                    <a href="" class="footer__link">Space Exploration</a>
+                    <a href="" class="footer__link">
+                        Biotechnology
+                        <span class="footer__new">New</span>
+                    </a>
+                    <a href="" class="footer__link">Renewable Energy</a>
+                    <a href="" class="footer__link">Biohacking</a>
+                </nav>
+                <nav class="footer__btn-menu">
+                    <h4 class="footer__title">Resources</h4>
+                    <div class="footer__buttons">
+                        <button class="button footer__res-btn">
+                            Whitepapers
+                            <svg class="icon icon_arrow">
+                                <use href="assets/icons.svg#arrow_up_right"></use>
+                            </svg>
+                        </button>
+                        <button class="button footer__res-btn">
+                            Ebooks
+                            <svg class="icon icon_arrow">
+                                <use href="assets/icons.svg#arrow_up_right"></use>
+                            </svg>
+                        </button>
+                        <button class="button footer__res-btn">
+                            Reports
+                            <svg class="icon icon_arrow">
+                                <use href="assets/icons.svg#arrow_up_right"></use>
+                            </svg>
+                        </button>
+                        <button class="button footer__res-btn">
+                            Research Papers
+                            <svg class="icon icon_arrow">
+                                <use href="assets/icons.svg#arrow_up_right"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <div class="footer__link-icons">
+                    <a href="#" class="footer__llin-icon">
+                        <svg class="icon icon_arrow-circle footer__icon-trans">
+                            <use href="assets/icons.svg#bird"></use>
+                        </svg>
+                    </a>
+                    <a href="#" class="footer__llin-icon">
+                        <svg class="icon icon_arrow-circle footer__icon-trans">
+                            <use href="assets/icons.svg#circle"></use>
+                        </svg>
+                    </a>
+                    <a href="#" class="footer__llin-icon">
+                        <svg class="icon icon_arrow-circle footer__icon-trans">
+                            <use href="assets/icons.svg#in"></use>
+                        </svg>
+                    </a>
+                </div>
+                <nav class="footer__menulow">
+                    <a href="#" class="footer__link-low">Terms & Conditions</a>
+                    <a href="#" class="footer__link-low">Privacy Policy</a>
+                </nav>
+                <a href="#" class="footer__link">
+                    © 2024 FutureTech. All rights reserved.
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+<script>
+  const country = document.getElementById('country');
+  const flag = document.getElementById('flag');
+
+  function updateFlag() {
+    const code = country.selectedOptions[0].dataset.flag;
+    flag.setAttribute('href', `assets/flags.svg#${code}`);
+  }
+
+  country.addEventListener('change', updateFlag);
+  window.addEventListener('pageshow', updateFlag);
+</script>

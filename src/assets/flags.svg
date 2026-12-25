@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+    <symbol id="in" viewBox="0 0 30 30">
+        <path fill="#f93" d="M0 0h30v10H0z"/>
+        <path fill="#fff" d="M0 10h30v10H0z"/>
+        <path fill="#138808" d="M0 20h30v10H0z"/>
+        <circle cx="15" cy="15" r="3.5" fill="none" stroke="#1a3a8f"/>
+    </symbol>
+    <symbol id="ru" viewBox="0 0 30 30">
+        <path fill="#fff" d="M0 0h30v10H0z"/>
+        <path fill="#0039a6" d="M0 10h30v10H0z"/>
+        <path fill="#d52b1e" d="M0 20h30v10H0z"/>
+    </symbol>
+    <symbol id="nl" viewBox="0 0 30 30">
+        <path fill="#ae1c28" d="M0 0h30v10H0z"/>
+        <path fill="#fff" d="M0 10h30v10H0z"/>
+        <path fill="#21468b" d="M0 20h30v10H0z"/>
+    </symbol>
+    <symbol id="de" viewBox="0 0 30 30">
+        <path fill="#000" d="M0 0h30v10H0z"/>
+        <path fill="#d00" d="M0 10h30v10H0z"/>
+        <path fill="#ffce00" d="M0 20h30v10H0z"/>
+    </symbol>
+    <symbol id="fr" viewBox="0 0 30 30">
+        <path fill="#002654" d="M0 0h10v30H0z"/>
+        <path fill="#fff" d="M10 0h10v30H10z"/>
+        <path fill="#ce1126" d="M20 0h10v30H20z"/>
+    </symbol>
+    <symbol id="us" viewBox="0 0 30 30">
+        <path fill="#fff" d="M0 0h30v30H0z"/>
+        <path stroke="#b22234" stroke-width="4.3" d="M0 2.15h30M0 10.75h30M0 19.35h30M0 27.95h30"/>
+        <path fill="#3c3b6e" d="M0 0h15v15H0z"/>
+    </symbol>
+</svg>

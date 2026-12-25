@@ -69,14 +69,18 @@
     &__subtitle {
         margin-top: 20px;
         margin-bottom: 6px;
-        @include mini-titles($font-size: 18px, $font-weight: 600);
+        @include mini-titles($font-size: 16px, $font-weight: 600);
 
         @media (min-width: $laptop) {
-            font-size: 20px;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            font-size: 18px;
         }
 
         @media (min-width: $desktop) {
-            font-size: 26px;
+            margin-top: 30px;
+            margin-bottom: 14px;
+            font-size: 22px;
         }
     }
 
@@ -96,7 +100,7 @@
     }
 
     &__image {
-        width: 100%;
+        width: 200%;
         max-width: 358px;
         height: 165px;
         border-radius: 12px;
@@ -112,6 +116,90 @@
         }
     }
 
+    &__boxes {
+        margin-top: 30px;
+        @media (min-width: $laptop) {
+            margin-top: 40px;
+            display: flex;
+            gap: 16px;
+            width: 200%;
+            max-width: 749px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 915px;
+            margin-top: 50px;
+            gap: 20px;
+        }
+    }
+    
+    &__box {
+        width: 200%;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        @media (min-width: $laptop) {
+            max-width: 493px;
+            margin-bottom: 0;
+            gap: 16px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 605px;
+            gap: 20px;
+        }
+    }
+
+    &__stats {
+        border: $borderdark15;
+        display: inline-block;
+        border-radius: 8px;
+        padding: 20px;
+        width: 100%;
+        max-width: 176px;
+        height: 82px;
+        box-sizing: border-box;
+        @include text();
+
+        @media (min-width: $laptop) {
+            padding: 24px;
+            max-width: 238px;
+            height: 98px;
+            font-size: 16px;
+            @include flex ($flex-direction: column,
+            $justify: center, $align: flex-start);
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 292px;
+            height: 121px;
+            font-size: 18px;
+        }
+        
+        span {
+            font-weight: 500;
+            color: $white;
+
+            @media (min-width: $desktop) {
+                font-size: 20px;
+            }
+        }
+
+        &_big {
+            max-width: 358px;
+
+            @media (min-width: $laptop) {
+                max-width: 238px;
+            }
+
+            @media (min-width: $desktop) {
+                max-width: 292px;
+            }
+        }
+    }
+
     &__img {
         width: 100%;
         border-radius: 12px;
@@ -119,13 +207,113 @@
         height: 223px;
 
         @media (min-width: $laptop) {
-            max-width: 386px;
-            height: 290px;
+            display: none;
+        }
+
+        &_laptop {
+            display: none;
+
+            @media (min-width: $laptop) {
+                display: inline-block;
+                max-width: 386px;
+                height: 290px;
+            }
+
+            @media (min-width: $desktop) {
+                max-width: 470px;
+                height: 290px;
+            }
+        }
+    }
+
+    &__list {
+        @media(min-width: $laptop) {
+            display: flex;
+        }
+    }
+
+    &__item {
+        padding: 40px 0;
+        width: 100%;
+
+        &:not(:last-child) {
+            border-bottom: $borderdark15;
         }
 
         @media (min-width: $laptop) {
-            max-width: 470px;
-            height: 290px;
+            border-bottom: none;
+            padding: 60px 0;
+
+            &:nth-child(1), &:nth-child(3) {
+                max-width: 417px;
+            }
+            
+            &:nth-child(2) {
+                max-width: 447px;
+                padding-left: 30px;
+                padding-right: 30px;
+                border-left: $borderdark15;
+                border-right: $borderdark15;
+            }
+
+            &:nth-child(1) {
+                padding-right: 30px;
+            }
+
+            &:nth-child(3) {
+                padding-left: 30px;
+            }
+        }
+
+        @media (min-width: $desktop) {
+            padding: 80px 0;
+            &:nth-child(1), &:nth-child(3) {
+                max-width: 517px;
+            }
+
+            &:nth-child(2) {
+                max-width: 563px;
+                padding-left: 46px;
+                padding-right: 46px;
+                border-left: $borderdark15;
+                border-right: $borderdark15;
+            }
+
+            &:nth-child(1) {
+                padding-right: 46px;
+            }
+
+            &:nth-child(3) {
+                padding-left: 46px;
+            }
+        }
+    }
+
+    &__subtext {
+        @include text();
+
+        @media (min-width: $laptop) {
+            max-width: 381px;
+            font-size: 16px;
+        }
+
+        @media (min-width: $desktop) {
+            max-width: 468px;
+            font-size: 18px;
+        }
+    }
+
+    &__itemlinks {
+        margin-top: 20px;
+        display: flex;
+        gap: 10px;
+
+        @media (min-width: $laptop) {
+            margin-top: 24px;
+        }
+
+        @media (min-width: $desktop) {
+            margin-top: 30px;
         }
     }
 
